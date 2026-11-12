@@ -1,0 +1,25 @@
+# Regras de análise estática do projeto.
+# Rode `flutter analyze` para conferir.
+
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+    - windows/**
+    - macos/**
+    - linux/**
+
+linter:
+  rules:
+    prefer_single_quotes: true
+    prefer_const_constructors: true
+    prefer_const_declarations: true
+    prefer_final_locals: true
+    always_use_package_imports: false
+    avoid_print: true
+    require_trailing_commas: true
+    sort_child_properties_last: true
